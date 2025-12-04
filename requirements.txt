@@ -1,0 +1,8 @@
+SpeechRecognition
+pyaudio
+google-generativeai
+gTTS
+pipwin
+streamlit
+python-dotenv
+pydub
