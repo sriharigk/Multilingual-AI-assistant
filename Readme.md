@@ -30,27 +30,21 @@ It listens to your voice, understands your query, sends it to Gemini, speaks the
 
 🧠 Tech Stack
 
+Speech-to-Text:	speech_recognition
 
+AI Model:	Google Gemini
 
-Component		Technology
+Text-to-Speech:	gTTS
 
-Speech-to-Text		speech\_recognition
+Web UI:	Streamlit
 
-AI Model		Google Gemini
+Environment Variables: python-dotenv
 
-Text-to-Speech		gTTS
-
-Web UI			Streamlit
-
-Environment Variables	python-dotenv
-
-Logging			Python Logging API
+Logging: Python Logging API
 
 
 
 🎧 Usage
-
-
 
 1. Click “Ask me anything”
 2. Speak your question
